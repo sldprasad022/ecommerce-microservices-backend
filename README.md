@@ -58,7 +58,6 @@ A production-style E-Commerce backend developed using Spring Boot Microservices 
 - Create Payment
 - Refund Payment
 - Payment History
-- Internal APIs for Order Service
 
 ---
 
