@@ -98,16 +98,6 @@ Swagger UI available for each microservice.
 
 ---
 
-## Future Improvements
-
-- Docker Compose
-- Kubernetes
-- Zipkin Distributed Tracing
-- Redis Cache
-- CI/CD Pipeline
-
----
-
 ## Author
 
 Durgaprasad
